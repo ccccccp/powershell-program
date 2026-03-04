@@ -1,0 +1,1 @@
+`.\createapp2.ps1 -name test2 -windowname 窗口111 -classname myClass`
